@@ -7,8 +7,7 @@
 // Play code: makefun-lantern-rattle-north (code 0 of 4).
 // Pool floor: 2130763312912814529 (Shelf-Made Tycoon).
 // The submitted quotes answer the JSONL deduplicator thread post,
-// AI Renamer, and Levla. A fourth quote landed on the Levla target
-// again, so it stays out of POSTS.json instead of duplicating a pool post.
+// AI Renamer, the stealth game thread post, and Levla.
 // Each @makefunai post was liked from @cancan2799 before quoting.
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
